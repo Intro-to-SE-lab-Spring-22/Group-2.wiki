@@ -103,3 +103,46 @@ Story Points: 2
 
 **Task Breakdown**  
 *  
+
+# Core feature 4: Interacting with Friend Timeline
+## User Story 1 : Like a post
+---
+As a user, I want to like posts of friends and mine by clicking the like button to react to posts I like.
+Feature Type: Core    
+Priority: Medium  
+Risk: Low  
+Story Points: 2    
+
+**User Sub Stories**  
+*  
+
+**Task Breakdown**  
+*  
+
+## User Story 2 : comment
+---
+As an user I want to comment below on posts so that I can share my opinion on the posts.
+Feature Type: Core    
+Priority: High  
+Risk: Low  
+Story Points: 2    
+
+**User Sub Stories**  
+*  
+
+**Task Breakdown**  
+*  
+
+## User Story 3 : share
+---
+As an user, I want to share the link of a post to share the post with others.
+Feature Type: Core    
+Priority: Medium
+Risk: Low  
+Story Points: 2    
+
+**User Sub Stories**  
+*  
+
+**Task Breakdown**  
+*  
