@@ -156,5 +156,5 @@ This section covers features that we have not decided to implement or not.
 
 > Public: anyone on or off Facebook can see who’s in the group and what they post.
 > private: only members can see who’s in the group and what they post.  
-> (Referred from https://www.facebook.com/help/286027304749263)
+> (from https://www.facebook.com/help/286027304749263)
 
