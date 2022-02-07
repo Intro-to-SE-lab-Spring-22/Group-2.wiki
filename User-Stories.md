@@ -1,4 +1,4 @@
-#👉 Core feature 1: Account
+# 👉 Core feature 1: Account
 ## User Story 1: Create Account 
 ---
 As a user, I want to create my account so that I can use the software.
@@ -46,7 +46,7 @@ As a user, I want to be able to edit my account so that I can update all of my i
 *
 
 
-#👉 Core feature 2: User Posting & Editing
+# 👉 Core feature 2: User Posting & Editing
 
 ## User Story 1: Composing a post
 ---
@@ -77,7 +77,7 @@ As a user, I want to be able to edit my posts on my timeline so that I can updat
 **Task Breakdown**  
 *
 
-#👉 Core feature 3: Accepting/Rejecting and Sending Friend Requests
+# 👉 Core feature 3: Accepting/Rejecting and Sending Friend Requests
 ## User Story 1: Sending Friend Requests
 ---
 As a user, I want to send friend requests to some other users so that I can connect with my friends and access their timelines.
@@ -106,7 +106,7 @@ As a user, I want to accept or reject friend requests I get from other users so 
 **Task Breakdown**  
 *  
 
-#👉 Core feature 4: Interacting with Friend Timeline
+# 👉 Core feature 4: Interacting with Friend Timeline
 ## User Story 1: Like a post
 ---
 As a user, I want to like posts of friends and mine by clicking the like button to react to posts I like.
@@ -149,7 +149,7 @@ As a user, I want to share the link of a post to share the post with others.
 **Task Breakdown**  
 *  
 
-#👉 Some other non-core features
+# 👉 Some other non-core features
 This section covers features that we have not decided to implement or not.
 
 1. Privacy setting: Public/Private 
