@@ -123,7 +123,7 @@ As a user, I want to like posts of others and mine by clicking the like button t
 
 ## User Story 2: Writing comments on a post
 ---
-As a user, I want to comment below on posts so that I can share my opinion on the posts.
+As a user, I want to comment below on posts so that I can share my opinion about the posts.
 - Feature Type: Core    
 - Priority: Medium  
 - Risk: Low  
