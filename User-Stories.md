@@ -74,7 +74,7 @@ As a user, I want to be able to edit my posts on my timeline so that I can updat
 **User Sub Stories**
 *  Users will be able only to modify the content of the post, not the date or author.
 
-**Task Breakdown**
+**Task Breakdown**  
 *
 
 # Core feature 3: Accepting/Rejecting and Sending Friend Requests
@@ -150,7 +150,7 @@ As a user, I want to share the link of a post to share the post with others.
 *  
 
 # Some other non-core features
-This section covers features that we have not decided to implement them or not.
+This section covers features that we have not decided to implement or not.
 
 1. Privacy setting: Public/Private 
 
