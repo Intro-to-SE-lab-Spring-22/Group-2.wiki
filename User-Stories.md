@@ -43,8 +43,37 @@ As a user, I want to be able to edit my account so that I can update all of my i
 * 
 
 **Task Breakdown**  
-*
+*  
 
+## User Story 4: Sign In 
+---
+As a user, I want to sign in with my ID and password so that I can access my account.
+
+- Feature Type: Core  
+- Priority: High
+- Risk: High  
+- Story Points: 2   
+
+**User Sub Stories**  
+* 
+
+**Task Breakdown**  
+*  
+
+## User Story 5: Sign Out
+---
+As a user, I want to sign out using the sign-out button to leave the web platform.
+
+- Feature Type: Core  
+- Priority: High
+- Risk: High  
+- Story Points: 2   
+
+**User Sub Stories**  
+* 
+
+**Task Breakdown**  
+*  
 
 # 👉 Core feature 2: User Posting & Editing
 
@@ -75,8 +104,21 @@ As a user, I want to be able to edit my posts on my timeline so that I can updat
 *  Users will be able only to modify the content of the post, not the date or author.
 
 **Task Breakdown**  
-*
+*  
 
+## User Story 3: Deleting a post
+---
+As a user, I want to be able to delete my posts on my timeline so that I can remove posts from the timeline.
+- Feature Type: Core    
+- Priority: Medium  
+- Risk: Medium    
+- Story Points: 2    
+
+**User Sub Stories**
+*  Users will be able only to modify the content of the post, not the date or author.
+
+**Task Breakdown**  
+*  
 # 👉 Core feature 3: Accepting/Rejecting and Sending Friend Requests
 ## User Story 1: Sending Friend Requests
 ---
@@ -105,6 +147,21 @@ As a user, I want to accept or reject friend requests I get from other users so 
 
 **Task Breakdown**  
 *  
+
+## User Story 3: Removing friends from friends list
+---
+As a user, I want to remove friends from my friends list so that I can disconnect from the friends that I don't want to interact with anymore.
+- Feature Type: Core    
+- Priority: Medium  
+- Risk: Medium  
+- Story Points: 1    
+
+**User Sub Stories**  
+*  
+
+**Task Breakdown**  
+*  
+
 
 # 👉 Core feature 4: Interacting with Friend Timeline
 ## User Story 1: Like a post
