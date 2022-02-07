@@ -109,7 +109,7 @@ As a user, I want to accept or reject friend requests I get from other users so 
 # 👉 Core feature 4: Interacting with Friend Timeline
 ## User Story 1: Like a post
 ---
-As a user, I want to like posts of friends and mine by clicking the like button to react to posts I like.
+As a user, I want to like posts of others and mine by clicking the like button to react to posts I like.
 - Feature Type: Core    
 - Priority: Medium  
 - Risk: Low  
