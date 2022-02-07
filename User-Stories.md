@@ -1,12 +1,28 @@
-# Core feature 1 : Account
+# Core feature 1: Account
 ## User Story 1: Create Account 
 ---
-As an user I want to create my account so that I can use the software.
+As a user, I want to create my account so that I can use the software.
 
-Feature Type: Core  
-Priority: High  
-Risk: High  
-Story Points: 2  
+- Feature Type: Core  
+- Priority: High  
+- Risk: High  
+- Story Points: 4  
+> **Story points**: units of measure for expressing an estimate of the overall effort required to fully implement a product backlog item or any other piece of work. (from https://www.atlassian.com/agile/project-management/estimation)
+
+**User Sub Stories**  
+* 
+
+**Task Breakdown**  
+* It requires DB work
+
+## User Story 2: Delete Account 
+---
+As a user, I want to be able to delete my account so that I can delete all of my information on the software.
+
+- Feature Type: Core  
+- Priority: High   
+- Risk: High  
+- Story Points: 2  
 
 **User Sub Stories**  
 * 
@@ -14,29 +30,14 @@ Story Points: 2
 **Task Breakdown**  
 *
 
-## User Story 2 : Delete Account 
+## User Story 3: Edit Account 
 ---
-As an user I want to be able to delete my account so that I can delete all of my information on the software.
+As a user, I want to be able to edit my account so that I can update all of my information on the software.
 
-Feature Type: Core  
-Priority: High   
-Risk: High  
-Story Points: 2  
-
-**User Sub Stories**  
-* 
-
-**Task Breakdown**  
-*
-
-## User Story 3 : Edit Account 
----
-As an user I want to be able to edit my account so that I can update all of my information on the software.
-
-Feature Type: Core  
-Priority: Low
-Risk: High  
-Story Points: 1   
+- Feature Type: Core  
+- Priority: Medium
+- Risk: High  
+- Story Points: 1   
 
 **User Sub Stories**  
 * 
@@ -47,13 +48,14 @@ Story Points: 1
 
 # Core feature 2: User Posting & Editing
 
-## User Story 1 : Composing a post
+## User Story 1: Composing a post
 ---
-As an user I want to compose a post on my timeline so that other users can see my posts.
-Feature Type: Core    
-Priority: Medium  
-Risk: High    
-Story Points: 2    
+As a user, I want to compose a post on my timeline so that other users can see my posts.
+
+- Feature Type: Core    
+- Priority: Medium  
+- Risk: High    
+- Story Points: 3    
 
 **User Sub Stories**
 *  
@@ -61,28 +63,28 @@ Story Points: 2
 **Task Breakdown**
 *
 
-## User Story 2 : Editing a post
+## User Story 2: Editing a post
 ---
-As an user I want to be able to edit my posts on my timeline so that I can update the content of a post.
-Feature Type: Core    
-Priority: Medium  
-Risk: High    
-Story Points: 2    
+As a user, I want to be able to edit my posts on my timeline so that I can update the content of a post.
+- Feature Type: Core    
+- Priority: Medium  
+- Risk: Medium    
+- Story Points: 2    
 
 **User Sub Stories**
-*  User can only modify the content of the post, not the date or author.
+*  Users will be able only to modify the content of the post, not the date or author.
 
 **Task Breakdown**
 *
 
-# Core feature 3 : Accepting/ Sending Friend Requests
-## User Story 1 : Sending Friend Requests
+# Core feature 3: Accepting/Rejecting and Sending Friend Requests
+## User Story 1: Sending Friend Requests
 ---
-As an user I want to send friend requests some other users so that I can connect with my friends and access their timeline.
-Feature Type: Core    
-Priority: High  
-Risk: Low  
-Story Points: 2    
+As a user, I want to send friend requests to some other users so that I can connect with my friends and access their timelines.
+- Feature Type: Core    
+- Priority: Medium 
+- Risk: Low 
+- Story Points: 2    
 
 **User Sub Stories**  
 *  
@@ -90,13 +92,13 @@ Story Points: 2
 **Task Breakdown**  
 *  
 
-## User Story 2 : Accepting a Friend Requests
+## User Story 2: Accepting/Rejecting a Friend Requests
 ---
-As an user I want to send friend requests some other users so that I can connect with my friends and access their timeline.
-Feature Type: Core    
-Priority: High  
-Risk: Low  
-Story Points: 2    
+As a user, I want to accept or reject friend requests I get from other users so that I can decide whether I accede to or not the friend requests.
+- Feature Type: Core    
+- Priority: Medium  
+- Risk: Low  
+- Story Points: 1    
 
 **User Sub Stories**  
 *  
@@ -105,13 +107,13 @@ Story Points: 2
 *  
 
 # Core feature 4: Interacting with Friend Timeline
-## User Story 1 : Like a post
+## User Story 1: Like a post
 ---
 As a user, I want to like posts of friends and mine by clicking the like button to react to posts I like.
-Feature Type: Core    
-Priority: Medium  
-Risk: Low  
-Story Points: 2    
+- Feature Type: Core    
+- Priority: Medium  
+- Risk: Low  
+- Story Points: 2    
 
 **User Sub Stories**  
 *  
@@ -119,13 +121,13 @@ Story Points: 2
 **Task Breakdown**  
 *  
 
-## User Story 2 : Writing comments on a post
+## User Story 2: Writing comments on a post
 ---
-As an user I want to comment below on posts so that I can share my opinion on the posts.
-Feature Type: Core    
-Priority: High  
-Risk: Low  
-Story Points: 2    
+As a user, I want to comment below on posts so that I can share my opinion on the posts.
+- Feature Type: Core    
+- Priority: Medium  
+- Risk: Low  
+- Story Points: 2    
 
 **User Sub Stories**  
 *  
@@ -133,16 +135,26 @@ Story Points: 2
 **Task Breakdown**  
 *  
 
-## User Story 3 : Sharing post links
+## User Story 3: Sharing a post link
 ---
-As an user, I want to share the link of a post to share the post with others.
-Feature Type: Core    
-Priority: Medium
-Risk: Low  
-Story Points: 2    
+As a user, I want to share the link of a post to share the post with others.
+- Feature Type: Core    
+- Priority: Medium
+- Risk: Low  
+- Story Points: 1    
 
 **User Sub Stories**  
 *  
 
 **Task Breakdown**  
 *  
+
+# Some other non-core features
+This section covers features that we have not decided to implement them or not.
+
+1. Privacy setting: Public/Private 
+
+> Public: anyone on or off Facebook can see who’s in the group and what they post.
+> private: only members can see who’s in the group and what they post.  
+> (Referred from https://www.facebook.com/help/286027304749263)
+
