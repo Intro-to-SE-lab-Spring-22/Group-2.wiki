@@ -149,7 +149,7 @@ As a user, I want to share the link of a post to share the post with others.
 **Task Breakdown**  
 *  
 
-# 👉 Some other non-core features
+# 📝 Some other non-core features
 This section covers features that we have not decided to implement or not.
 
 1. Privacy setting: Public/Private 
