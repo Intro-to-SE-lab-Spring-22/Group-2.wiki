@@ -119,7 +119,7 @@ Story Points: 2
 **Task Breakdown**  
 *  
 
-## User Story 2 : comment
+## User Story 2 : Writing comments on a post
 ---
 As an user I want to comment below on posts so that I can share my opinion on the posts.
 Feature Type: Core    
@@ -133,7 +133,7 @@ Story Points: 2
 **Task Breakdown**  
 *  
 
-## User Story 3 : share
+## User Story 3 : Sharing post links
 ---
 As an user, I want to share the link of a post to share the post with others.
 Feature Type: Core    
