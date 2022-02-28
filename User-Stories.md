@@ -29,7 +29,9 @@ As a user, I want to be able to delete my account so that I can delete all of my
 * 
 
 **Task Breakdown**  
-*
+- create page to edit/manage account
+- add option to delete account
+- add functionality to remove account info from database
 
 ## User Story 3: Edit Account 
 ---
@@ -41,7 +43,10 @@ As a user, I want to be able to edit my account so that I can update all of my i
 - Story Points: 1   
 
 **User Sub Stories**  
-* 
+- Create page to edit/manage account
+- decide on account info to be added ie bio, birthday, hobbies, etc.
+- add dialog box for each field to be edited
+- add functionality to update database
 
 **Task Breakdown**  
 *  
@@ -59,7 +64,7 @@ As a user, I want to sign in with my ID and password so that I can access my acc
 * 
 
 **Task Breakdown**  
-*  
+- create login page
 
 ## User Story 5: Sign Out
 ---
@@ -74,7 +79,8 @@ As a user, I want to sign out using the sign-out button to leave the web platfor
 * 
 
 **Task Breakdown**  
-*  
+- include button to log out
+- add functionality to actually sign the user out when button is pressed
 
 # 👉 Core feature 2: User Posting & Editing
 
@@ -91,7 +97,9 @@ As a user, I want to compose a post on my timeline so that other users can see m
 *  
 
 **Task Breakdown**
-*
+- add button/dialog to add a post
+- create post creation page/dialog box
+- update story feeds
 
 ## User Story 2: Editing a post
 ---
@@ -105,7 +113,10 @@ As a user, I want to be able to edit my posts on my timeline so that I can updat
 *  Users will be able only to modify the content of the post, not the date or author.
 
 **Task Breakdown**  
-*  
+- add functionality to navigate to previous posts
+- add button/option to edit post
+- add functionality to prevent edits after a certain time
+- add functionality to change the post in the database
 
 ## User Story 3: Deleting a post
 ---
@@ -119,7 +130,10 @@ As a user, I want to be able to delete my posts on my timeline so that I can rem
 *  Users will be able only to modify the content of the post, not the date or author.
 
 **Task Breakdown**  
-*  
+- add functionality to navigate to previous posts
+- add button/option to delete post
+- add functionality to remove post from the database
+
 # 👉 Core feature 3: Accepting/Rejecting and Sending Friend Requests
 ## User Story 1: Sending Friend Requests
 ---
@@ -133,7 +147,9 @@ As a user, I want to send friend requests to some other users so that I can conn
 *  
 
 **Task Breakdown**  
-*  
+- add search page to find users
+- create pages for users
+- add button to send friend request to user
 
 ## User Story 2: Accepting/Rejecting a Friend Requests
 ---
@@ -147,7 +163,10 @@ As a user, I want to accept or reject friend requests I get from other users so 
 *  
 
 **Task Breakdown**  
-*  
+- add notification system
+- include button to accept, reject, or ignore friend request in notification
+- add functionality to flag two users as 'friends'
+- add functionality to update this
 
 ## User Story 3: Removing friends from friends list
 ---
@@ -161,7 +180,10 @@ As a user, I want to remove friends from my friends list so that I can disconnec
 *  
 
 **Task Breakdown**  
-*  
+- add 'friends' page
+- add option to remove friend, either from the 'friends' page, or the account page of friend to be removed
+- add functionality to flag two users as 'friends'
+- add functionality to update this
 
 
 # 👉 Core feature 4: Interacting with Friend Timeline
