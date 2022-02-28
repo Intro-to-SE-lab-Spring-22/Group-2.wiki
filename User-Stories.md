@@ -13,6 +13,7 @@ As a user, I want to create my account so that I can use the software.
 * 
 
 **Task Breakdown**  
+- Create Account Creation Page
 * It requires DB work
 
 ## User Story 2: Delete Account 
