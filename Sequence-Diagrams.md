@@ -14,3 +14,23 @@
 ## User Story 5: Sign Out
 ![Copy of Sequence diagram _ SignOut](https://user-images.githubusercontent.com/77952232/156076889-46a9354c-7ca1-42fe-873b-98e505d2ecd2.jpeg)
 
+# 👉 Core feature 2: User Posting & Editing
+## User Story 1: Composing a post
+
+## User Story 2: Editing a post
+
+## User Story 3: Deleting a post
+
+# 👉 Core feature 3: Accepting/Rejecting and Sending Friend Requests
+## User Story 1: Sending Friend Requests
+
+## User Story 2: Accepting/Rejecting a Friend Requests
+
+## User Story 3: Removing friends from friends list
+
+# 👉 Core feature 4: Interacting with Friend Timeline
+## User Story 1: Like a post
+
+## User Story 2: Writing comments on a post
+
+## User Story 3: Sharing a post link
