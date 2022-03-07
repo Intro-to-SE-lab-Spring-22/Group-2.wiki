@@ -6,3 +6,6 @@ We had our second meeting on 2/07/22 at the McCain building. We worked on the re
 
 # ✔️ 3rd Meeting (02/21/22)
 We had our third meeting on 2/21/22 at the McCain building during the lab. We finished class diagrams and started to work on the actual programming. We also decided to change the database to Firebase from SQL.
+
+# ✔️ 4th Meeting (03/07/22)
+We had our fourth meeting on 3/07/22 at the McCain building during the lab. We demonstrated the current progress of the website to the TA and received feedback. We discussed working on input validation and routing issues. Issues were created in the github repo and tasks had been assigned.
