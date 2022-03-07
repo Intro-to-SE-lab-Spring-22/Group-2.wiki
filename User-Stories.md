@@ -199,7 +199,9 @@ As a user, I want to like posts of others and mine by clicking the like button t
 *  
 
 **Task Breakdown**  
-*  
+- add 'like' button to posts
+- add like counter to posts
+- add functionality to track number of likes in database
 
 ## User Story 2: Writing comments on a post
 ---
@@ -213,7 +215,10 @@ As a user, I want to comment below on posts so that I can share my opinion about
 *  
 
 **Task Breakdown**  
-*  
+- add 'comment' button to posts
+- add comment section linked to posts
+- add functionality to store comments associated with post in database
+
 
 ## User Story 3: Sharing a post link
 ---
@@ -227,7 +232,9 @@ As a user, I want to share the link of a post to share the post with others.
 *  
 
 **Task Breakdown**  
-*  
+- add 'share' option on posts
+- add functionality to display link to post when share button is clicked
+- add ability to share to other sites?
 
 # 📝 Some other non-core features
 This section covers features that we have not decided to implement or not.
