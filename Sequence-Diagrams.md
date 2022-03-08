@@ -16,10 +16,14 @@
 
 # 👉 Core feature 2: User Posting & Editing
 ## User Story 1: Composing a post
+![Composing a post (1)](https://user-images.githubusercontent.com/77952232/157293491-cab8ee60-acf3-48d3-8a73-6523bb32e5a1.jpeg)
 
 ## User Story 2: Editing a post
+![Editing a post (1)](https://user-images.githubusercontent.com/77952232/157293667-d22c82ca-1982-462b-856d-b440a637b647.jpeg)
 
 ## User Story 3: Deleting a post
+![Deleting a post](https://user-images.githubusercontent.com/77952232/157293360-838f6125-ab5b-411f-a4d9-356ee02ea8a5.jpeg)
+
 
 # 👉 Core feature 3: Accepting/Rejecting and Sending Friend Requests
 ## User Story 1: Sending Friend Requests
