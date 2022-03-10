@@ -32,9 +32,11 @@
 
 ## User Story 3: Removing friends from friends list
 
-# 👉 Core feature 4: Interacting with Friend Timeline
+# 👉 Core feature 4: Interacting with Friends' Timeline
 ## User Story 1: Like a post
+![Like a post](https://user-images.githubusercontent.com/77952232/157608059-79731f2d-33c8-42b6-989b-b9163591f40c.jpeg)
 
 ## User Story 2: Writing comments on a post
+![Comment a post](https://user-images.githubusercontent.com/77952232/157608347-025bb6e2-153f-4710-ae40-6374f5d3977b.jpeg)
 
 ## User Story 3: Sharing a post link
