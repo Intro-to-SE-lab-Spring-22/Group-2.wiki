@@ -29,8 +29,11 @@
 ## User Story 1: Sending Friend Requests
 
 ## User Story 2: Accepting/Rejecting a Friend Requests
+![Sending Friend Request (1)](https://user-images.githubusercontent.com/77952232/157610991-564c90af-263e-4d5a-9970-6df43e080e0a.jpeg)
 
 ## User Story 3: Removing friends from friends list
+![Sending Friend Request (3)](https://user-images.githubusercontent.com/77952232/157612351-51095757-b777-4dd3-8708-ebbc72fd023d.jpeg)
+
 
 # 👉 Core feature 4: Interacting with Friends' Timeline
 ## User Story 1: Like a post
