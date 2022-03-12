@@ -27,6 +27,7 @@
 
 # 👉 Core feature 3: Accepting/Rejecting and Sending Friend Requests
 ## User Story 1: Sending Friend Requests
+![share a post (1)](https://user-images.githubusercontent.com/77952232/158005784-a5a6a68b-705e-4bc1-847e-65e2db38506c.jpeg)
 
 ## User Story 2: Accepting/Rejecting a Friend Requests
 ![Sending Friend Request (1)](https://user-images.githubusercontent.com/77952232/157610991-564c90af-263e-4d5a-9970-6df43e080e0a.jpeg)
@@ -43,3 +44,5 @@
 ![Comment a post](https://user-images.githubusercontent.com/77952232/157608347-025bb6e2-153f-4710-ae40-6374f5d3977b.jpeg)
 
 ## User Story 3: Sharing a post link
+![share a post](https://user-images.githubusercontent.com/77952232/158005352-30bad1fe-2be9-438f-b343-82e027838843.jpeg)
+
