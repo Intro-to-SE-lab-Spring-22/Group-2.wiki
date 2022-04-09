@@ -9,9 +9,6 @@ As a user, I want to create my account so that I can use the software.
 - Story Points: 4  
 > **Story points**: units of measure for expressing an estimate of the overall effort required to fully implement a product backlog item or any other piece of work. (from https://www.atlassian.com/agile/project-management/estimation)
 
-**User Sub Stories**  
-* 
-
 **Task Breakdown**  
 - Create Account Creation Page
 * It requires DB work
@@ -24,9 +21,6 @@ As a user, I want to be able to delete my account so that I can delete all of my
 - Priority: High   
 - Risk: High  
 - Story Points: 2  
-
-**User Sub Stories**  
-* 
 
 **Task Breakdown**  
 - create page to edit/manage account
@@ -42,14 +36,11 @@ As a user, I want to be able to edit my account so that I can update all of my i
 - Risk: High  
 - Story Points: 1   
 
-**User Sub Stories**  
+**Task Breakdown**  
 - Create page to edit/manage account
 - decide on account info to be added ie bio, birthday, hobbies, etc.
 - add dialog box for each field to be edited
-- add functionality to update database
-
-**Task Breakdown**  
-*  
+- add functionality to update database 
 
 ## User Story 4: Sign In 
 ---
@@ -59,9 +50,6 @@ As a user, I want to sign in with my ID and password so that I can access my acc
 - Priority: High
 - Risk: High  
 - Story Points: 2   
-
-**User Sub Stories**  
-* 
 
 **Task Breakdown**  
 - create login page
@@ -74,9 +62,6 @@ As a user, I want to sign out using the sign-out button to leave the web platfor
 - Priority: High
 - Risk: High  
 - Story Points: 2   
-
-**User Sub Stories**  
-* 
 
 **Task Breakdown**  
 - include button to log out
@@ -92,9 +77,6 @@ As a user, I want to compose a post on my timeline so that other users can see m
 - Priority: Medium  
 - Risk: High    
 - Story Points: 3    
-
-**User Sub Stories**
-*  
 
 **Task Breakdown**
 - add button/dialog to add a post
@@ -141,10 +123,7 @@ As a user, I want to send friend requests to some other users so that I can conn
 - Feature Type: Core    
 - Priority: Medium 
 - Risk: Low 
-- Story Points: 2    
-
-**User Sub Stories**  
-*  
+- Story Points: 2     
 
 **Task Breakdown**  
 - add search page to find users
@@ -159,8 +138,6 @@ As a user, I want to accept or reject friend requests I get from other users so 
 - Risk: Low  
 - Story Points: 1    
 
-**User Sub Stories**  
-*  
 
 **Task Breakdown**  
 - add notification system
@@ -175,9 +152,6 @@ As a user, I want to remove friends from my friends list so that I can disconnec
 - Priority: Medium  
 - Risk: Medium  
 - Story Points: 1    
-
-**User Sub Stories**  
-*  
 
 **Task Breakdown**  
 - add 'friends' page
@@ -195,9 +169,6 @@ As a user, I want to like posts of others and mine by clicking the like button t
 - Risk: Low  
 - Story Points: 2    
 
-**User Sub Stories**  
-*  
-
 **Task Breakdown**  
 - add 'like' button to posts
 - add like counter to posts
@@ -210,9 +181,6 @@ As a user, I want to comment below on posts so that I can share my opinion about
 - Priority: Medium  
 - Risk: Low  
 - Story Points: 2    
-
-**User Sub Stories**  
-*  
 
 **Task Breakdown**  
 - add 'comment' button to posts
@@ -227,9 +195,6 @@ As a user, I want to share the link of a post to share the post with others.
 - Priority: Medium
 - Risk: Low  
 - Story Points: 1    
-
-**User Sub Stories**  
-*  
 
 **Task Breakdown**  
 - add 'share' option on posts
